@@ -1,0 +1,16 @@
+product,accuracy,correct,total
+bottle,0.6145,51,83
+cable,0.5800,87,150
+capsule,0.5379,71,132
+carpet,0.4530,53,117
+grid,0.3846,30,78
+hazelnut,0.6273,69,110
+leather,0.3710,46,124
+metal_nut,0.7565,87,115
+pill,0.6946,116,167
+screw,0.7438,119,160
+tile,0.8632,101,117
+toothbrush,0.3333,14,42
+transistor,0.6700,67,100
+wood,0.4430,35,79
+zipper,0.3113,47,151

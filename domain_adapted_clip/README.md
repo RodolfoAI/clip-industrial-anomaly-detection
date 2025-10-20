@@ -1,0 +1,1 @@
+pretrained (base CLIP) → domain-adapted
